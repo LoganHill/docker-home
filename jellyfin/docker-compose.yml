@@ -35,7 +35,7 @@ services:
               capabilities: [gpu]
 
   sonarr:
-    image: lscr.io/linuxserver/sonarr:4.0.20.3014-ls5@sha256:c7d1df25e428da6c9ace05daea0d34e59522978a3843ea1944812f855af4086c
+    image: lscr.io/linuxserver/sonarr:4.0.20.3014-ls9@sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156
     container_name: sonarr
     environment:
       - PUID=1000
@@ -58,7 +58,7 @@ services:
       traefik.http.routers.sonarr.middlewares: authentik@docker
   
   radarr:
-    image: lscr.io/linuxserver/radarr:6.4.4.10685-ls326@sha256:51a9ac2a9eb47afc833541e5fd6c11b86eb9f810694c22fa2429e3078e9194b2
+    image: lscr.io/linuxserver/radarr:6.4.4.10685-ls327@sha256:7a20f20de63706eee2ff6e4ac1f989a70c961f456aa47ccb6c78f2bb7657d9ae
     container_name: radarr
     environment:
       - PUID=1000
@@ -81,7 +81,7 @@ services:
       traefik.http.routers.radarr.middlewares: authentik@docker
 
   lidarr:
-    image: lscr.io/linuxserver/lidarr:3.1.6.5079-ls48@sha256:a91ef0642c15c9bd7c4260fee98fa99972c61601e37c8a96411d6a9cf0e9ad40
+    image: lscr.io/linuxserver/lidarr:3.1.6.5079-ls52@sha256:d5d36bde027db0f0a220998405133b91f2e0bb72126a581677457c05a251d6e4
     container_name: lidarr
     environment:
       - PUID=1000
@@ -126,7 +126,7 @@ services:
       traefik.http.routers.prowlarr.middlewares: authentik@docker
 
   qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent:5.3.0_v2.1.2-ls487@sha256:3d4c4545d51a690a0df15a2ff99038823a88a9822df8e794526447b9afbd7384
+    image: lscr.io/linuxserver/qbittorrent:5.3.1_v2.1.3-ls492@sha256:d8a89f6696f87d5c8490cdea6c18ce997841dd86444920c17989eb4faddd345a
     container_name: qbittorrent
     environment:
       - PUID=1000
