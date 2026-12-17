@@ -41,7 +41,7 @@ services:
   # No UI; tune via CLAMD_CONF_<Option>, which the image's /init writes into clamd.conf.
   # Only on this stack's default network, so nothing else on `proxy` can reach 3310.
   clamav:
-    image: clamav/clamav:1.5.4_base@sha256:64ca916618842ba469ef38a501e6c2f42a68281c064c03749b0126c0fb085ce5
+    image: clamav/clamav:1.5.5_base@sha256:ee425afd8686954aa1cb6588d92d38ede7b26323e8a1c16b4a9fa1d05032463a
     container_name: clamav
     environment:
       - TZ=Pacific/Auckland
