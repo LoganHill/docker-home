@@ -147,7 +147,7 @@ services:
       - "/srv/monitoring/textfile:/textfile:ro"
 
   exporter_gpu:
-    image: utkuozdemir/nvidia_gpu_exporter:1.19.0@sha256:4b18ec4390279d90c8f40e952ba1d575f7df1691f29bb5be79843238483b35f5
+    image: utkuozdemir/nvidia_gpu_exporter:2.2.0@sha256:f15ad30a2f0176bfe4a16f1218c9a4a1e42fbf962ed701b0ad7b1250148ef5f9
     container_name: exporter_gpu
     restart: always
     networks:
